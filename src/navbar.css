@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.nav div.left{
+    flex-direction: row;
+}
+.nav div.left img{
+    width: 70px;
+}
+.nav ul{
+    display: flex;
+    flex-direction: row;  
+    gap: 60px; 
+    
+}
+
+.nav ul a{
+    color: #fff;
+}
+
+.nav .right a.button{
+    color: #fff;
+    padding: 7px 25px;
+    outline: 1px solid #fff;
+    border-radius: 10px;
+}
